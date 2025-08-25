@@ -1,0 +1,296 @@
+            color: var(--accent-gold);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .ryan-content {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero-cta {
+                justify-content: center;
+            }
+
+            .success-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Pulse effect for CTA */
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+            }
+        }
+
+        .btn-primary:hover {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">F¹ • Lab</a>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#about">關於我們</a></li>
+                        <li><a href="#success">成功案例</a></li>
+                        <li><a href="#services">服務內容</a></li>
+                        <li><a href="#contact">聯絡我們</a></li>
+                    </ul>
+                </nav>
+                <a href="#cta" class="cta-header">免費諮詢</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-subtitle">F¹ • Lab 好棧智研所</p>
+                    <h1 class="hero-title">
+                        家族的匱乏到我為止<br>
+                        <span class="highlight">家族的富庶從我開始</span>
+                    </h1>
+                    <p class="hero-description">
+                        25歲包租創業，8個月買到房<br>
+                        3年資產從負債到超過1500萬<br>
+                        打造「首代思維」，翻轉家族命運
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#cta" class="btn-primary">免費買房健診</a>
+                        <a href="#success" class="btn-secondary">成功案例</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-placeholder">
+                        <div class="image-suggestion">
+                            <strong>建議圖片位置</strong><br>
+                            Ryan專業形象照<br>
+                            或「我！25歲包租.png」
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="success-stories" id="success">
+        <div class="container">
+            <h2 class="section-title">真實學員成功案例</h2>
+            <div class="success-grid">
+                <div class="success-card fade-in-up">
+                    <div class="success-number">300萬</div>
+                    <div class="success-label">資產膨脹</div>
+                    <div class="success-name">蘇泓任 Ryan Xu</div>
+                    <div class="success-time">2年達成</div>
+                </div>
+                <div class="success-card fade-in-up">
+                    <div class="success-number">1081萬</div>
+                    <div class="success-label">投資獲利</div>
+                    <div class="success-name">黃暐雲 WeiWei</div>
+                    <div class="success-time">台積電進駐效應</div>
+                </div>
+                <div class="success-card fade-in-up">
+                    <div class="success-number">1.5年</div>
+                    <div class="success-label">買房+海外資產</div>
+                    <div class="success-name">吳美恩 Sakura Wu</div>
+                    <div class="success-time">完美規劃</div>
+                </div>
+                <div class="success-card fade-in-up">
+                    <div class="success-number">逆轉</div>
+                    <div class="success-label">信用重建</div>
+                    <div class="success-name">王宗仁 Dj Blessd</div>
+                    <div class="success-time">從協商到買房</div>
+                </div>
+                <div class="success-card fade-in-up">
+                    <div class="success-number">900萬</div>
+                    <div class="success-label">資產膨脹</div>
+                    <div class="success-name">傅建勲 Hsun Fu</div>
+                    <div class="success-time">負債600萬翻身</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ryan Introduction -->
+    <section class="ryan-intro" id="about">
+        <div class="container">
+            <div class="ryan-content">
+                <div class="ryan-image">
+                    <div class="ryan-image-placeholder">
+                        <div class="image-suggestion">
+                            <strong>建議圖片位置</strong><br>
+                            Ryan介紹圖片<br>
+                            「IMG_6479.jpeg」
+                        </div>
+                    </div>
+                </div>
+                <div class="ryan-text">
+                    <h2>創辦人 Ryan 蘇泓任</h2>
+                    <p>從負債到財富自由的實戰專家，25歲開始包租創業，8個月內成功購入第一間房產，3年內資產從負債翻轉至超過1500萬。</p>
+                    <p>專精於「首代思維」培養，幫助學員打破家族貧窮循環，建立世代財富傳承系統。</p>
+                    <div class="achievement-tags">
+                        <span class="achievement-tag">25歲包租創業</span>
+                        <span class="achievement-tag">8個月買房</span>
+                        <span class="achievement-tag">3年1500萬</span>
+                        <span class="achievement-tag">首代思維</span>
+                    </div>
+                    <p>透過系統化的財商教育和實戰指導，已成功幫助數百位學員實現財務自由夢想。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">五大核心服務</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3 class="service-title">財商導航系統</h3>
+                    <p class="service-description">量化你與買房之間的差距，打造「看得懂、做得到」的個人財商路徑圖。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3 class="service-title">買房距離分數</h3>
+                    <p class="service-description">精準評估購屋能力，制定最適合的買房策略和時程規劃。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3 class="service-title">投資策略規劃</h3>
+                    <p class="service-description">根據個人風險承受度，設計專屬的投資組合和資產配置方案。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h3 class="service-title">社群學習支持</h3>
+                    <p class="service-description">加入志同道合的學習社群，共同成長，分享經驗與資源。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3 class="service-title">一對一專業諮詢</h3>
+                    <p class="service-description">個人化深度諮詢，解決具體財務問題，制定專屬行動方案。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>準備好翻轉你的財務人生了嗎？</h2>
+                <p>立即預約免費買房健診，讓專業團隊為你量身打造財富藍圖</p>
+                <a href="#" class="btn-primary">立即預約免費諮詢</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>聯絡資訊</h3>
+                    <p>Email: info@f1lab.com</p>
+                    <p>電話: 0900-000-000</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速連結</h3>
+                    <p><a href="#about">關於我們</a></p>
+                    <p><a href="#services">服務內容</a></p>
+                    <p><a href="#success">成功案例</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>社群媒體</h3>
+                    <p><a href="#">Facebook</a></p>
+                    <p><a href="#">Instagram</a></p>
+                    <p><a href="#">YouTube</a></p>
+                </div>
+            </div>
+            <p>&copy; 2024 F¹ Lab 好棧智研所. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.success-card, .service-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+
